@@ -14,7 +14,7 @@ This Wiki is a quick-start and FAQ companion. The project's version-controlled [
 
 - [Import an existing PDF library](https://github.com/hematic/dnd-collection-tracker/blob/main/docs/guide/pdf-import.md)
 - [Search inside your PDFs](https://github.com/hematic/dnd-collection-tracker/blob/main/docs/guide/pdf-search.md)
-- [FAQ](FAQ)
+- [FAQ](https://github.com/hematic/dnd-collection-tracker/wiki/FAQ)
 
 ## Host and maintain it
 
@@ -27,4 +27,4 @@ This Wiki is a quick-start and FAQ companion. The project's version-controlled [
 
 ## Need help?
 
-Start with the [FAQ](FAQ). For detailed instructions, follow the linked guide; those guides are maintained alongside the app and take precedence over Wiki notes.
+Start with the [FAQ](https://github.com/hematic/dnd-collection-tracker/wiki/FAQ). For detailed instructions, follow the linked guide; those guides are maintained alongside the app and take precedence over Wiki notes.
