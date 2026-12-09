@@ -16,7 +16,7 @@ No. Scanning is read-only: it suggests catalog matches based on file and folder 
 
 ## Does the app have its own login?
 
-No. The local-only Docker setup has no login and should stay local. For shared or remote access, put the app behind a reverse proxy that handles authentication. You can also configure a read-only guest address alongside an authenticated editor address. See [Reverse proxy and login](https://github.com/hematic/dnd-collection-tracker/blob/main/docs/hosting/reverse-proxy.md).
+It supports optional **built-in OpenID Connect (OIDC)** login (compatible with Pocket ID, Authentik, Authelia OIDC, and Keycloak) as well as reverse-proxy forward auth. The local-only Docker setup has no login and should stay local. For shared or remote deployments, you can require OIDC login for everyone, or allow public read-only browsing on a single hostname with a **Sign in** button for admins and elevated readers. Admins can also create **Access Groups** in the app to limit readers (or anonymous guests) to specific editions, book types, settings, series, tags, or individual books. See [Reverse proxy and login](https://github.com/hematic/dnd-collection-tracker/blob/main/docs/hosting/reverse-proxy.md).
 
 ## Is a CSV export a backup?
 
